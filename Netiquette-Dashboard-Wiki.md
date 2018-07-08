@@ -1,1 +1,0 @@
-This page explains how to set up data providers and dashboard panels for Netiquette.
